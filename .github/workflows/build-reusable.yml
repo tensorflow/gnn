@@ -61,7 +61,7 @@ jobs:
       run:
         shell: bash
     container:
-      image: us-docker.pkg.dev/ml-oss-artifacts-published/ml-public-container/ml-build:latest@sha256:3402b2e3615982b51c094ee108c5d4475b80550d8c35c6359e5965bd6abbe775 # ratchet:us-docker.pkg.dev/ml-oss-artifacts-published/ml-public-container/ml-build:latest
+      image: us-docker.pkg.dev/ml-oss-artifacts-published/ml-public-container/ml-build:latest@sha256:b2c17f237085d2c4da3934d5b1a3e0c776e032a1e6720050d4fd64b99384e449 # ratchet:us-docker.pkg.dev/ml-oss-artifacts-published/ml-public-container/ml-build:latest
     timeout-minutes: 60
     steps:
       - name: Checkout
