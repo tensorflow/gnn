@@ -597,7 +597,7 @@ def _satisfies_size_constraints_internal(
         check_fn(
             _fold_constants(
                 lambda x, y: x | y, could_add_new_component,  # pyrefly: ignore[bad-argument-type]
-                _fold_constants(lambda x, y: x == y, padded_size,
+                _fold_constants(lambda x, y: x == y, padded_size,  # pyrefly: ignore[bad-argument-type]
                                 target_total_size)),
             (f'Could not pad <{entity_name}> {entity_type}. To do this, at'
              ' least one graph component must be added to the input graph.'
@@ -625,7 +625,7 @@ def _satisfies_size_constraints_internal(
                  min_entities_per_component=0)
 
     assert target_total_size is not None
-    has_all_edges = _fold_constants(lambda x, y: x == y, total_size,
+    has_all_edges = _fold_constants(lambda x, y: x == y, total_size,  # pyrefly: ignore[bad-argument-type]
                                     target_total_size)  # pyrefly: ignore[bad-argument-type]
     indices = item.adjacency.get_indices_dict()
     for _, (incident_node_set_name, _) in indices.items():
